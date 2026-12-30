@@ -75,7 +75,7 @@
       font-size: 1.8rem;
       font-weight: 800;
       letter-spacing: 1px;
-      font-mono: monospace;
+      font-family: monospace;
       margin: 8px 0;
     }
     .hero-target-time { font-size: 0.8rem; opacity: 0.8; }
@@ -168,6 +168,15 @@
       border-radius: 4px;
       margin-left: 4px;
     }
+    .badge-confirmed {
+      display: inline-block;
+      background: #16a34a;
+      color: #fff;
+      font-size: 0.7rem;
+      padding: 1px 6px;
+      border-radius: 4px;
+      margin-left: 4px;
+    }
 
     /* 待辦清單純列表 */
     .todo-list { list-style: square; padding-left: 20px; font-size: 0.9rem; color: var(--text-main); }
@@ -245,34 +254,41 @@
 
   <!-- 3. 已確認預訂項 -->
   <div class="card">
-    <div class="card-title">✈️ 機票 / 租車 / 酒店資訊</div>
+    <div class="card-title">✈️ 機票 / 租車 / 酒店 / 門票資訊</div>
     
     <div class="booking-item">
       <div class="booking-header"><span>去程航班 (CX473 ➔ CX315)</span><span class="nav-link">國泰航空</span></div>
-      <div class="booking-detail">2027/02/02 18:35 TPE ➔ 08:30 (+1d) MAD</div>
+      <div class="booking-detail">2027/02/02 18:35 (GMT+8) TPE ➔ 02/03 08:30 (CET) MAD</div>
     </div>
 
     <div class="booking-item">
       <div class="booking-header"><span>回程航班 (CX372 ➔ CX530)</span><span class="nav-link">國泰航空</span></div>
-      <div class="booking-detail">2027/02/10 11:25 MAD ➔ 11:00 (+1d) TPE</div>
+      <div class="booking-detail">2027/02/10 11:25 (CET) MAD ➔ 02/11 11:00 (GMT+8) TPE</div>
     </div>
 
     <div class="booking-item">
-      <div class="booking-header"><span>D1 住宿：Parador de Toledo</span></div>
+      <div class="booking-header"><span>D2 住宿：Parador de Toledo</span></div>
       <div class="booking-detail">📍 Cerro del Emperador, s/n, 45002 Toledo, 西班牙</div>
       <a href="https://www.google.com/maps/search/?api=1&query=Parador+de+Toledo" target="_blank" class="btn btn-outline btn-sm" style="margin-top:4px;">🗺️ 地圖導航</a>
     </div>
 
     <div class="booking-item">
-      <div class="booking-header"><span>D2-D3 & D8 住宿：Hotel Sardinero Madrid</span></div>
+      <div class="booking-header"><span>D3-D4 & D8 住宿：Hotel Sardinero Madrid</span></div>
       <div class="booking-detail">📍 Plaza de Alonso Martínez, 3, Chamberí, 28004 Madrid, 西班牙</div>
       <a href="https://www.google.com/maps/search/?api=1&query=Hotel+Sardinero+Madrid" target="_blank" class="btn btn-outline btn-sm" style="margin-top:4px;">🗺️ 地圖導航</a>
     </div>
 
     <div class="booking-item">
-      <div class="booking-header"><span>D4-D7 住宿：HOTEL REGINA BARCELONA</span></div>
+      <div class="booking-header"><span>D5-D7 住宿：HOTEL REGINA BARCELONA</span></div>
       <div class="booking-detail">📍 Carrer de Bergara, 4, Eixample, 08002 Barcelona, 西班牙</div>
       <a href="https://www.google.com/maps/search/?api=1&query=HOTEL+REGINA+BARCELONA" target="_blank" class="btn btn-outline btn-sm" style="margin-top:4px;">🗺️ 地圖導航</a>
+    </div>
+
+    <div class="booking-item">
+      <div class="booking-header"><span>門票：聖家堂 Sagrada Família</span><span class="badge-confirmed">已出票</span></div>
+      <div class="booking-detail">📅 2027/02/08 (一) 09:45 (CET) | 一般票×2、敬老票×2（含官方 App 語音導覽）</div>
+      <div class="booking-detail">📍 入口：Carrer de la Marina, Barcelona（⚠️ 請隨身攜帶護照查驗）</div>
+      <a href="https://www.google.com/maps/search/?api=1&query=Sagrada+Familia+Carrer+de+la+Marina+entrance" target="_blank" class="btn btn-outline btn-sm" style="margin-top:4px;">🗺️ 導航至入口</a>
     </div>
   </div>
 
@@ -291,11 +307,11 @@
       </div>
       <div class="timeline">
         <div class="timeline-item">
-          <div class="timeline-time">18:35</div>
+          <div class="timeline-time">18:35 (GMT+8)</div>
           <div class="timeline-content">CX473 桃園機場 (TPE) 起飛 ➔ 20:40 抵達香港 (HKG)</div>
         </div>
         <div class="timeline-item">
-          <div class="timeline-time">20:40</div>
+          <div class="timeline-time">20:40 (GMT+8)</div>
           <div class="timeline-content">香港機場貴賓室休息與洗澡</div>
         </div>
       </div>
@@ -312,15 +328,15 @@
       </div>
       <div class="timeline">
         <div class="timeline-item">
-          <div class="timeline-time">00:40 - 08:30</div>
+          <div class="timeline-time">00:40 (GMT+8) - 08:30 (CET)</div>
           <div class="timeline-content">CX315 香港 ➔ 馬德里 (MAD 4S 航廈)</div>
         </div>
         <div class="timeline-item">
-          <div class="timeline-time">08:30 - 09:30</div>
+          <div class="timeline-time">08:30 - 09:30 (CET)</div>
           <div class="timeline-content">入境、機場取車自駕前往 Toledo (約 1 小時車程)</div>
         </div>
         <div class="timeline-item">
-          <div class="timeline-time">下午</div>
+          <div class="timeline-time">下午 (CET)</div>
           <div class="timeline-content"><a href="https://www.google.com/maps/search/?api=1&query=Toledo+Old+Town" class="nav-link" target="_blank">Toledo 古城漫遊</a>、入住 Parador de Toledo</div>
         </div>
       </div>
@@ -337,11 +353,11 @@
       </div>
       <div class="timeline">
         <div class="timeline-item">
-          <div class="timeline-time">上午</div>
-          <div class="timeline-content">Toledo 古城景點探索與退房</div>
+          <div class="timeline-time">上午 (CET)</div>
+          <div class="timeline-content">Toledo 古城景點探索與退房（備案：Aranjuez 水岸或 Chinchón 圓形廣場）</div>
         </div>
         <div class="timeline-item">
-          <div class="timeline-time">下午</div>
+          <div class="timeline-time">下午 (CET)</div>
           <div class="timeline-content">自駕返回馬德里市區還車 ➔ 入住 Hotel Sardinero Madrid</div>
         </div>
       </div>
@@ -354,7 +370,7 @@
       </div>
       <div class="timeline">
         <div class="timeline-item">
-          <div class="timeline-time">全天</div>
+          <div class="timeline-time">全天 (CET)</div>
           <div class="timeline-content">馬德里市區巡禮（普拉多美術館<span class="badge-ticket">需預約</span>、主廣場、皇宮）</div>
         </div>
       </div>
@@ -367,21 +383,42 @@
       </div>
       <div class="timeline">
         <div class="timeline-item">
-          <div class="timeline-time">下午</div>
+          <div class="timeline-time">下午 (CET)</div>
           <div class="timeline-content">搭乘高鐵火車 (約3小時) 前往巴塞隆納 ➔ 入住 HOTEL REGINA BARCELONA</div>
         </div>
       </div>
     </div>
 
-    <!-- Day 6-7 -->
+    <!-- Day 6 -->
     <div style="margin-bottom: 20px;">
       <div class="day-header">
-        <div class="day-title">Day 6-7 | 2027/02/07-08 巴塞隆納建築探索</div>
+        <div class="day-title">Day 6 | 2027/02/07 (日) 巴塞隆納建築探索</div>
       </div>
       <div class="timeline">
         <div class="timeline-item">
-          <div class="timeline-time">全天</div>
-          <div class="timeline-content">聖家堂 <span class="badge-ticket">需提前訂票</span>、奎爾公園 <span class="badge-ticket">需提前訂票</span>、巴特婁之家</div>
+          <div class="timeline-time">全天 (CET)</div>
+          <div class="timeline-content">奎爾公園 <span class="badge-ticket">需提前訂票</span>、巴特婁之家、市區散步</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Day 7 -->
+    <div style="margin-bottom: 20px;">
+      <div class="day-header" onclick="toggleCollapsible('day7Map')">
+        <div class="day-title">Day 7 | 2027/02/08 (一) 聖家堂參觀</div>
+        <div class="day-map-toggle">🗺️ 展開路線</div>
+      </div>
+      <div id="day7Map" class="collapsible-content">
+        <a href="https://www.google.com/maps/dir/?api=1&origin=HOTEL+REGINA+BARCELONA&destination=Sagrada+Familia+Carrer+de+la+Marina+entrance" target="_blank" class="btn btn-sm">開啟飯店 ➔ 聖家堂入口導航</a>
+      </div>
+      <div class="timeline">
+        <div class="timeline-item">
+          <div class="timeline-time">09:45 (CET)</div>
+          <div class="timeline-content">
+            <a href="https://www.google.com/maps/search/?api=1&query=Sagrada+Familia+Carrer+de+la+Marina+entrance" class="nav-link" target="_blank">聖家堂 Sagrada Família</a>
+            <span class="badge-confirmed">已出票</span><br>
+            由 Carrer de la Marina 入場，請帶護照查驗並準備官方 App 語音導覽
+          </div>
         </div>
       </div>
     </div>
@@ -393,7 +430,7 @@
       </div>
       <div class="timeline">
         <div class="timeline-item">
-          <div class="timeline-time">下午</div>
+          <div class="timeline-time">下午 (CET)</div>
           <div class="timeline-content">搭乘高鐵返回馬德里 ➔ 入住 Hotel Sardinero Madrid</div>
         </div>
       </div>
@@ -406,12 +443,12 @@
       </div>
       <div class="timeline">
         <div class="timeline-item">
-          <div class="timeline-time">02/10 09:00</div>
-          <div class="timeline-content">抵達馬德里機場 (MAD 4S)辦理退稅</div>
+          <div class="timeline-time">02/10 09:00 (CET)</div>
+          <div class="timeline-content">抵達馬德里機場 (MAD 4S) 辦理退稅</div>
         </div>
         <div class="timeline-item">
-          <div class="timeline-time">02/10 11:25</div>
-          <div class="timeline-content">CX372 起飛 ➔ 02/11 11:00 抵達台北 (TPE)</div>
+          <div class="timeline-time">02/10 11:25 (CET)</div>
+          <div class="timeline-content">CX372 起飛 ➔ 02/11 11:00 (GMT+8) 抵達台北 (TPE)</div>
         </div>
       </div>
     </div>
@@ -422,8 +459,8 @@
   <div class="card">
     <div class="card-title">📝 待辦清單</div>
     <ul class="todo-list">
+      <li>下載聖家堂官方 App 並預先載入語音導覽</li>
       <li>預訂馬德里至巴塞隆納往返高鐵火車票 (Renfe / Iryo / Ouigo)</li>
-      <li>預訂聖家堂 (Sagrada Família) 入場與登塔門票</li>
       <li>預訂奎爾公園 (Park Güell) 門票</li>
       <li>預訂普拉多美術館門票</li>
       <li>辦理申根保險與國際駕照 (自駕駕駛)</li>
