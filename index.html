@@ -160,6 +160,19 @@
     .timeline-time { font-size: 0.75rem; font-weight: 700; color: var(--accent-color); }
     .timeline-content { font-size: 0.9rem; color: var(--text-main); }
     .timeline-note { font-size: 0.78rem; color: var(--text-sub); margin-top: 2px; }
+    .transit-tag {
+      display: inline-block;
+      background: #e0f2fe;
+      color: #0369a1;
+      font-size: 0.72rem;
+      padding: 2px 6px;
+      border-radius: 4px;
+      margin-top: 3px;
+      font-weight: 600;
+    }
+    @media (prefers-color-scheme: dark) {
+      .transit-tag { background: #1e3a5f; color: #7dd3fc; }
+    }
     .badge-ticket {
       display: inline-block;
       background: #e74c3c;
@@ -195,7 +208,7 @@
   <!-- 1. 頂部此刻關注卡片 -->
   <div class="card hero-card">
     <div class="hero-next-event" id="nextEventName">距離啟程：台北 TPE ➔ 馬德里 MAD</div>
-    <div class="countdown-timer" id="timerDisplay">00天 00時 00分 00秒</div>
+    <div class="countdown-timer" id="timerDisplay">計算中...</div>
     <div class="hero-target-time">目標時間：2027-02-02 18:35 (GMT+8)</div>
   </div>
 
@@ -252,9 +265,11 @@
     </div>
 
     <div class="booking-item">
-      <div class="booking-header"><span>D2 住宿：Parador de Toledo</span></div>
-      <div class="booking-detail">📍 Cerro del Emperador, s/n, 45002 Toledo, 西班牙</div>
-      <a href="https://www.google.com/maps/search/?api=1&query=Parador+de+Toledo" target="_blank" class="btn btn-outline btn-sm" style="margin-top:4px;">🗺️ 地圖導航</a>
+      <div class="booking-header"><span>D2 住宿：Parador de Toledo</span><span class="badge-confirmed">已訂妥</span></div>
+      <div class="booking-detail">📅 2027/02/03 (三) 14:00 入住 ➔ 02/04 (四) 12:00 前退房｜高級雙人房×2（含早餐）</div>
+      <div class="booking-detail">📍 Cerro del Emperador, Carretera de Cobisa, 20, 45002 Toledo, 西班牙</div>
+      <div class="booking-detail">📞 +34 925 22 18 50｜🚗 附近設有免費公共停車（不可預約）</div>
+      <a href="https://www.google.com/maps/search/?api=1&query=Parador+de+Toledo+Carretera+de+Cobisa+20" target="_blank" class="btn btn-outline btn-sm" style="margin-top:4px;">🗺️ 地圖導航</a>
     </div>
 
     <div class="booking-item">
@@ -318,7 +333,10 @@
         </div>
         <div class="timeline-item">
           <div class="timeline-time">08:30 - 09:30 (CET)</div>
-          <div class="timeline-content">入境、機場取車自駕前往 Toledo (約 1 小時車程)</div>
+          <div class="timeline-content">
+            入境、機場取車自駕前往 Toledo
+            <div class="transit-tag">🚗 自駕約 1 小時</div>
+          </div>
         </div>
         <div class="timeline-item">
           <div class="timeline-time">下午 (CET)</div>
@@ -343,7 +361,10 @@
         </div>
         <div class="timeline-item">
           <div class="timeline-time">下午 (CET)</div>
-          <div class="timeline-content">自駕返回馬德里市區還車 ➔ 入住 Hotel Sardinero Madrid</div>
+          <div class="timeline-content">
+            自駕返回馬德里市區還車 ➔ 入住 Hotel Sardinero Madrid
+            <div class="transit-tag">🚗 自駕約 1 小時</div>
+          </div>
         </div>
       </div>
     </div>
@@ -373,7 +394,10 @@
       <div class="timeline">
         <div class="timeline-item">
           <div class="timeline-time">08:30 (CET)</div>
-          <div class="timeline-content">離開 Hotel Sardinero Madrid 前往 <a href="https://www.google.com/maps/search/?api=1&query=Madrid+Puerta+de+Atocha" class="nav-link" target="_blank">Madrid Atocha 車站</a></div>
+          <div class="timeline-content">
+            離開 Hotel Sardinero Madrid 前往 <a href="https://www.google.com/maps/search/?api=1&query=Madrid+Puerta+de+Atocha" class="nav-link" target="_blank">Madrid Atocha 車站</a>
+            <div class="transit-tag">🚕 Uber/計程車約 10–15 分鐘（或地鐵 L1 約 15–20 分）</div>
+          </div>
         </div>
         <div class="timeline-item">
           <div class="timeline-time">09:27 - 13:03 (CET)</div>
@@ -384,33 +408,38 @@
         </div>
         <div class="timeline-item">
           <div class="timeline-time">13:30 - 14:00 (CET)</div>
-          <div class="timeline-content">抵達 <a href="https://www.google.com/maps/search/?api=1&query=HOTEL+REGINA+BARCELONA" class="nav-link" target="_blank">Hotel Regina Barcelona</a> 寄放行李</div>
+          <div class="timeline-content">
+            抵達 <a href="https://www.google.com/maps/search/?api=1&query=HOTEL+REGINA+BARCELONA" class="nav-link" target="_blank">Hotel Regina Barcelona</a> 寄放行李
+            <div class="transit-tag">🚕 Sants 車站叫車約 15 分（有大行李建議叫車，地鐵 L3 約 15 分）</div>
+          </div>
         </div>
         <div class="timeline-item">
           <div class="timeline-time">14:00 - 15:00 (CET)</div>
           <div class="timeline-content">
             <a href="https://www.google.com/maps/search/?api=1&query=La+Rambla+Barcelona" class="nav-link" target="_blank">蘭布拉大道</a> ➔ <a href="https://www.google.com/maps/search/?api=1&query=Nude+Project+Carrer+de+la+Canuda+37+Barcelona" class="nav-link" target="_blank">Nude Project</a>
-            <div class="timeline-note">西班牙潮牌（Carrer de la Canuda, 37）</div>
+            <div class="transit-tag">🚶 飯店步行約 5–8 分鐘</div>
           </div>
         </div>
         <div class="timeline-item">
           <div class="timeline-time">15:00 - 16:00 (CET)</div>
           <div class="timeline-content">
             午餐 ＋ 咖啡：<a href="https://www.google.com/maps/search/?api=1&query=Nomad+Coffee+Lab+%26+Shop+Barcelona" class="nav-link" target="_blank">Nomad Coffee</a>
-            <div class="timeline-note">在老城區／哥德區周邊用午餐並喝 Nomad Coffee</div>
+            <div class="transit-tag">🚶 由 Nude Project 步行約 10–12 分鐘</div>
           </div>
         </div>
         <div class="timeline-item">
           <div class="timeline-time">16:00 - 17:15 (CET)</div>
           <div class="timeline-content">
-            <a href="https://www.google.com/maps/search/?api=1&query=Gothic+Quarter+Barcelona" class="nav-link" target="_blank">哥德區</a> ＆ <a href="https://www.google.com/maps/search/?api=1&query=Barcelona+Cathedral" class="nav-link" target="_blank">巴塞隆納主教座堂</a> ➔ <a href="https://www.google.com/maps/search/?api=1&query=Palau+de+la+M%C3%BAsica+Catalana" class="nav-link" target="_blank">加泰隆尼亞音樂宮</a> ➔ <a href="https://www.google.com/maps/search/?api=1&query=Jon+Cake+Barcelona" class="nav-link" target="_blank">Jon Cake</a>
-            <div class="timeline-note">Jon Cake 週六約 12:00–20:00 營業，走一走遇到順手買巴斯克蛋糕</div>
+            <a href="https://www.google.com/maps/search/?api=1&query=Gothic+Quarter+Barcelona" class="nav-link" target="_blank">哥德區</a> ＆ <a href="https://www.google.com/maps/search/?api=1&query=Barcelona+Cathedral" class="nav-link" target="_blank">主教座堂</a> ➔ <a href="https://www.google.com/maps/search/?api=1&query=Palau+de+la+M%C3%BAsica+Catalana" class="nav-link" target="_blank">加泰隆尼亞音樂宮</a> ➔ <a href="https://www.google.com/maps/search/?api=1&query=Jon+Cake+Barcelona" class="nav-link" target="_blank">Jon Cake</a>
+            <div class="transit-tag">🚶 各點相距步行 5–10 分鐘內</div>
+            <div class="timeline-note">Jon Cake 週六約 12:00–20:00 營業，走一走遇到順手買</div>
           </div>
         </div>
         <div class="timeline-item">
           <div class="timeline-time">17:30 - 18:30 (CET)</div>
           <div class="timeline-content">
             <a href="https://www.google.com/maps/search/?api=1&query=Barceloneta+Beach" class="nav-link" target="_blank">巴塞隆內塔海灘</a> 看日落
+            <div class="transit-tag">🚶 步行約 18–20 分鐘（或地鐵 L4 / 叫車約 8–10 分）</div>
             <div class="timeline-note">2 月日落約 18:10–18:20，海風偏冷記得加件外套</div>
           </div>
         </div>
@@ -435,6 +464,7 @@
           <div class="timeline-time">08:30 - 15:00 預計 (CET)</div>
           <div class="timeline-content">
             <a href="https://www.google.com/maps/search/?api=1&query=Montserrat+Monastery" class="nav-link" target="_blank">蒙特塞拉特山齒輪火車 ＆ 黑聖母導覽團</a><span class="badge-ticket">需訂票</span>
+            <div class="transit-tag">🚌 導覽團往返（集合點距飯店多為步行 3–15 分鐘）</div>
             <div class="timeline-note">行程約 5–7 小時（約 USD 74/人）；週日正常開放，但上午 11:00 有彌撒人潮較多；午餐於山上自由解決</div>
           </div>
         </div>
@@ -463,7 +493,8 @@
           <div class="timeline-time">08:15 建議 (CET)</div>
           <div class="timeline-content">
             早餐：<a href="https://www.google.com/maps/search/?api=1&query=Brunch+%26+Cake+near+Hotel+Regina+Barcelona" class="nav-link" target="_blank">Brunch & Cake</a>（離飯店最近分店）
-            <div class="timeline-note">⚠️ 注意多數分店 09:00 開門，09:45 須進聖家堂；若時間太趕可改至聖家堂後 11:45 當早午餐</div>
+            <div class="transit-tag">🚶 飯店步行約 10–12 分鐘</div>
+            <div class="timeline-note">⚠️ 注意多數分店 09:00 開門，09:45 須進聖家堂；若太趕可改至聖家堂後 11:45 當早午餐</div>
           </div>
         </div>
         <div class="timeline-item">
@@ -471,6 +502,7 @@
           <div class="timeline-content">
             <a href="https://www.google.com/maps/search/?api=1&query=Sagrada+Familia+Carrer+de+la+Marina+entrance" class="nav-link" target="_blank">聖家堂 Sagrada Família</a>
             <span class="badge-confirmed">已出票</span>
+            <div class="transit-tag">🚇 地鐵 L2/L5 或叫車約 12–15 分鐘（步行約 30–35 分）</div>
             <div class="timeline-note">由 Carrer de la Marina 入場，請帶護照查驗並準備官方 App 語音導覽</div>
           </div>
         </div>
@@ -478,7 +510,7 @@
           <div class="timeline-time">11:45 - 12:30 (CET)</div>
           <div class="timeline-content">
             逛街：<a href="https://www.google.com/maps/search/?api=1&query=Paloma+Wool+Avinguda+Diagonal+360+Barcelona" class="nav-link" target="_blank">Paloma Wool 旗艦店</a>
-            <div class="timeline-note">Av. Diagonal 360（11:00 開門，聖家堂步行約 12 分鐘）</div>
+            <div class="transit-tag">🚶 聖家堂步行約 12–15 分鐘（叫車約 5 分）</div>
           </div>
         </div>
         <div class="timeline-item">
@@ -489,28 +521,30 @@
           <div class="timeline-time">13:45 - 14:45 (CET)</div>
           <div class="timeline-content">
             <a href="https://www.google.com/maps/search/?api=1&query=Casa+Mil%C3%A0+Barcelona" class="nav-link" target="_blank">米拉之家</a> ➔ <a href="https://www.google.com/maps/search/?api=1&query=Casa+Batll%C3%B3+Barcelona" class="nav-link" target="_blank">巴特羅之家</a>
-            <div class="timeline-note">外觀拍照 ＋ 禮品店買窗花磁鐵（兩棟相距步行 6 分鐘）</div>
+            <div class="transit-tag">🚶 Paloma ➔ 米拉約 8–10 分；米拉 ➔ 巴特羅約 6 分</div>
+            <div class="timeline-note">外觀拍照 ＋ 禮品店買窗花磁鐵</div>
           </div>
         </div>
         <div class="timeline-item">
           <div class="timeline-time">14:45 - 16:00 (CET)</div>
           <div class="timeline-content">
             <a href="https://www.google.com/maps/search/?api=1&query=CASA+LOEWE+Barcelona+Passeig+de+Gr%C3%A0cia+35" class="nav-link" target="_blank">Casa Loewe 旗艦店</a> ＆ <a href="https://www.google.com/maps/search/?api=1&query=Passeig+de+Gr%C3%A0cia+Barcelona" class="nav-link" target="_blank">格拉西亞大道</a>
-            <div class="timeline-note">Loewe 旗艦店就在巴特羅之家旁，記得帶護照辦理退稅</div>
+            <div class="transit-tag">🚶 巴特羅之家旁步行約 1 分鐘</div>
+            <div class="timeline-note">記得帶護照辦理退稅</div>
           </div>
         </div>
         <div class="timeline-item">
           <div class="timeline-time">16:00 - 16:45 (CET)</div>
           <div class="timeline-content">
             下午點心：<a href="https://www.google.com/maps/search/?api=1&query=Xurreria+Laietana+Barcelona" class="nav-link" target="_blank">Xurreria Laietana 西班牙油條</a>
-            <div class="timeline-note">安排於正餐之間的點心時間，搭巧克力醬最剛好</div>
+            <div class="transit-tag">🚇 地鐵/叫車約 10 分鐘（步行約 15–18 分）</div>
           </div>
         </div>
         <div class="timeline-item">
           <div class="timeline-time">16:45 - 17:30 (CET)</div>
           <div class="timeline-content">
-            <a href="https://www.google.com/maps/search/?api=1&query=Pla%C3%A7a+de+Catalunya+Barcelona" class="nav-link" target="_blank">加泰隆尼亞廣場 Plaça de Catalunya</a>
-            <div class="timeline-note">逛完步行約 3 分鐘即可返回 Hotel Regina Barcelona</div>
+            <a href="https://www.google.com/maps/search/?api=1&query=Pla%C3%A7a+de+Catalunya+Barcelona" class="nav-link" target="_blank">加泰隆尼亞廣場</a> ➔ 回飯店
+            <div class="transit-tag">🚶 步行約 8–12 分鐘</div>
           </div>
         </div>
         <div class="timeline-item">
@@ -533,23 +567,31 @@
         <div class="timeline-item">
           <div class="timeline-time">08:00 - 09:00 (CET)</div>
           <div class="timeline-content">
-            輕食早餐：<a href="https://www.google.com/maps/search/?api=1&query=Buenas+Migas+Pla%C3%A7a+de+la+Universitat+1+Barcelona" class="nav-link" target="_blank">Buenas Migas</a>（大學廣場分店，步行即達）
+            輕食早餐：<a href="https://www.google.com/maps/search/?api=1&query=Buenas+Migas+Pla%C3%A7a+de+la+Universitat+1+Barcelona" class="nav-link" target="_blank">Buenas Migas</a>
+            <div class="transit-tag">🚶 飯店步行約 3–5 分鐘</div>
           </div>
         </div>
         <div class="timeline-item">
           <div class="timeline-time">09:30 - 12:00 (CET)</div>
           <div class="timeline-content">
             <a href="https://www.google.com/maps/search/?api=1&query=Park+G%C3%BCell+Barcelona" class="nav-link" target="_blank">奎爾公園 Park Güell</a><span class="badge-ticket">需提前訂票</span>
+            <div class="transit-tag">🚕 建議叫車約 15–20 分（地鐵 L3＋上坡步行約 35–40 分）</div>
             <div class="timeline-note">由 2/7 移至 2/9 上午，預留約 2 小時拍照參觀</div>
           </div>
         </div>
         <div class="timeline-item">
           <div class="timeline-time">12:30 - 13:30 (CET)</div>
-          <div class="timeline-content">午餐時間 ＋ 回 Hotel Regina 拿行李</div>
+          <div class="timeline-content">
+            午餐時間 ＋ 回 Hotel Regina 拿行李
+            <div class="transit-tag">🚕 叫車回飯店約 15–20 分鐘</div>
+          </div>
         </div>
         <div class="timeline-item">
           <div class="timeline-time">下午 (CET)</div>
-          <div class="timeline-content">搭乘高鐵返回馬德里（建議選 14:00–15:00 以後的班次） ➔ 入住 Hotel Sardinero Madrid</div>
+          <div class="timeline-content">
+            搭乘高鐵返回馬德里（建議選 14:00–15:00 以後的班次） ➔ 入住 Hotel Sardinero Madrid
+            <div class="transit-tag">🚕 飯店至 Sants 車站約 15 分鐘</div>
+          </div>
         </div>
       </div>
     </div>
@@ -562,7 +604,10 @@
       <div class="timeline">
         <div class="timeline-item">
           <div class="timeline-time">02/10 09:00 (CET)</div>
-          <div class="timeline-content">抵達馬德里機場 (MAD 4S) 辦理退稅</div>
+          <div class="timeline-content">
+            抵達馬德里機場 (MAD 4S) 辦理退稅
+            <div class="transit-tag">🚕 飯店叫車至機場約 20–25 分鐘</div>
+          </div>
         </div>
         <div class="timeline-item">
           <div class="timeline-time">02/10 11:25 (CET)</div>
@@ -604,20 +649,39 @@
 
 <script>
   (function () {
-    const targetDate = new Date("2027-02-02T18:35:00+08:00").getTime();
-    const displayEl = document.getElementById("timerDisplay");
+    // 使用 Date.UTC 避免任何瀏覽器或手機對時區字串解析失敗
+    // 2027-02-02 18:35:00 (GMT+8) = 2027-02-02 10:35:00 (UTC)
+    var targetTime = Date.UTC(2027, 1, 2, 10, 35, 0);
+    var displayEl = document.getElementById("timerDisplay");
 
     function updateCountdown() {
       if (!displayEl) return;
-      const now = Date.now();
-      const diff = targetDate - now;
+      var now = Date.now();
+      var diff = targetTime - now;
 
-      if (diff <= 0) {
+      if (isNaN(diff) || diff <= 0) {
         displayEl.textContent = "行程進行中 / 已結束";
         return;
       }
 
-      const days = Math.floor(diff / (1000 * 60 * 60 * 24));
-      const hours = Math.floor((diff % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
-      const minutes = Math.floor((diff % (1000 * 60 * 60)) / (1000 * 60));
-      const seconds = Math.floor((diff % (1000
+      var days = Math.floor(diff / 86400000);
+      var hours = Math.floor((diff % 86400000) / 3600000);
+      var minutes = Math.floor((diff % 3600000) / 60000);
+      var seconds = Math.floor((diff % 60000) / 1000);
+
+      var pad = function (n) { return n < 10 ? "0" + n : String(n); };
+      displayEl.textContent = days + "天 " + pad(hours) + "時 " + pad(minutes) + "分 " + pad(seconds) + "秒";
+    }
+
+    updateCountdown();
+    setInterval(updateCountdown, 1000);
+  })();
+
+  function toggleCollapsible(id) {
+    var el = document.getElementById(id);
+    if (el) el.classList.toggle("active");
+  }
+</script>
+
+</body>
+</html>
