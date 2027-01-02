@@ -204,37 +204,24 @@
     <div class="card-title">🗺️ 行程總覽路線圖</div>
     <div class="svg-map-container">
       <svg viewBox="0 0 500 350" xmlns="http://www.w3.org/2000/svg">
-        <!-- 海洋背景 -->
         <rect width="500" height="350" fill="#e0f2fe"/>
-        
-        <!-- 伊比利半島 (西班牙+葡萄牙) 簡化輪廓 -->
         <path d="M 60,30 
                  L 180,30 Q 280,35 340,30 Q 420,40 450,110 
                  Q 470,160 440,210 Q 370,250 320,280 
                  Q 260,310 190,300 Q 150,300 130,280
                  L 110,230 L 100,160 L 60,110 Z" 
               fill="#f1f5f9" stroke="#cbd5e1" stroke-width="2"/>
-
-        <!-- 葡萄牙區域（淡色區隔） -->
         <path d="M 60,110 L 100,160 L 110,230 L 130,280 Q 110,270 90,230 Q 75,180 60,110 Z" 
               fill="#e2e8f0" opacity="0.6"/>
-
-        <!-- 地名水域標記 -->
         <text x="40" y="200" font-size="11" fill="#0284c7" font-weight="bold" opacity="0.6">大西洋 Atlantic</text>
         <text x="340" y="270" font-size="11" fill="#0284c7" font-weight="bold" opacity="0.6">地中海 Mediterranean</text>
         <text x="290" y="60" font-size="12" fill="#94a3b8" font-weight="bold" opacity="0.8">西班牙 SPAIN</text>
 
-        <!-- 行程手繪路徑線 -->
-        <!-- Madrid -> Toledo (D2 藍) -->
         <path d="M 230,150 L 210,190" stroke="#0284c7" stroke-width="3.5" stroke-dasharray="5,4" fill="none"/>
-        <!-- Toledo -> Madrid (D3 綠) -->
         <path d="M 210,190 L 230,150" stroke="#16a34a" stroke-width="2.5" stroke-dasharray="4,4" fill="none"/>
-        <!-- Madrid -> Barcelona (D5 紫) -->
         <path d="M 230,150 Q 320,110 405,100" stroke="#9333ea" stroke-width="3.5" stroke-dasharray="5,4" fill="none"/>
-        <!-- Barcelona -> Madrid (D8 橘) -->
         <path d="M 405,100 Q 315,130 230,150" stroke="#ea580c" stroke-width="2.5" stroke-dasharray="4,4" fill="none"/>
 
-        <!-- 城市標點與文字 -->
         <circle cx="230" cy="150" r="7" fill="#dc2626" stroke="#ffffff" stroke-width="2"/>
         <text x="230" y="135" font-size="13" font-weight="800" text-anchor="middle" fill="#991b1b">馬德里 Madrid</text>
         <text x="230" y="168" font-size="10" font-weight="bold" text-anchor="middle" fill="#475569">(住3晚)</text>
@@ -381,7 +368,7 @@
         <div class="day-map-toggle">🗺️ 展開路線</div>
       </div>
       <div id="day5Map" class="collapsible-content">
-        <a href="https://www.google.com/maps/dir/?api=1&origin=HOTEL+REGINA+BARCELONA&waypoints=La+Rambla+Barcelona|Nude+Project+Carrer+de+la+Canuda+37+Barcelona|Barcelona+Cathedral|Nomad+Coffee+Lab+%26+Shop+Barcelona|Jon+Cake+Barcelona|Palau+de+la+M%C3%BAsica+Catalana&destination=Barceloneta+Beach" target="_blank" class="btn btn-sm">開啟老城區全天多點導航</a>
+        <a href="https://www.google.com/maps/dir/?api=1&origin=HOTEL+REGINA+BARCELONA&waypoints=La+Rambla+Barcelona|Nude+Project+Carrer+de+la+Canuda+37+Barcelona|Barcelona+Cathedral|Nomad+Coffee+Lab+%26+Shop+Barcelona|Palau+de+la+M%C3%BAsica+Catalana|Jon+Cake+Barcelona&destination=Barceloneta+Beach" target="_blank" class="btn btn-sm">開啟老城區全天多點導航</a>
       </div>
       <div class="timeline">
         <div class="timeline-item">
@@ -400,28 +387,24 @@
           <div class="timeline-content">抵達 <a href="https://www.google.com/maps/search/?api=1&query=HOTEL+REGINA+BARCELONA" class="nav-link" target="_blank">Hotel Regina Barcelona</a> 寄放行李</div>
         </div>
         <div class="timeline-item">
-          <div class="timeline-time">14:00 - 15:15 (CET)</div>
+          <div class="timeline-time">14:00 - 15:00 (CET)</div>
           <div class="timeline-content">
-            <a href="https://www.google.com/maps/search/?api=1&query=La+Rambla+Barcelona" class="nav-link" target="_blank">蘭布拉大道</a> ➔ 逛街 <a href="https://www.google.com/maps/search/?api=1&query=Nude+Project+Carrer+de+la+Canuda+37+Barcelona" class="nav-link" target="_blank">Nude Project</a>
-            <div class="timeline-note">西班牙潮牌（Carrer de la Canuda, 37），就在蘭布拉大道轉角</div>
+            <a href="https://www.google.com/maps/search/?api=1&query=La+Rambla+Barcelona" class="nav-link" target="_blank">蘭布拉大道</a> ➔ <a href="https://www.google.com/maps/search/?api=1&query=Nude+Project+Carrer+de+la+Canuda+37+Barcelona" class="nav-link" target="_blank">Nude Project</a>
+            <div class="timeline-note">西班牙潮牌（Carrer de la Canuda, 37）</div>
           </div>
         </div>
         <div class="timeline-item">
-          <div class="timeline-time">15:15 - 16:00 (CET)</div>
-          <div class="timeline-content"><a href="https://www.google.com/maps/search/?api=1&query=Gothic+Quarter+Barcelona" class="nav-link" target="_blank">哥德區</a> ＆ <a href="https://www.google.com/maps/search/?api=1&query=Barcelona+Cathedral" class="nav-link" target="_blank">巴塞隆納主教座堂</a></div>
-        </div>
-        <div class="timeline-item">
-          <div class="timeline-time">16:00 - 16:45 (CET)</div>
+          <div class="timeline-time">15:00 - 16:00 (CET)</div>
           <div class="timeline-content">
-            下午茶：<a href="https://www.google.com/maps/search/?api=1&query=Nomad+Coffee+Lab+%26+Shop+Barcelona" class="nav-link" target="_blank">Nomad Coffee</a> ＆ <a href="https://www.google.com/maps/search/?api=1&query=Jon+Cake+Barcelona" class="nav-link" target="_blank">Jon Cake</a>
-            <div class="timeline-note">位於老城區／Born 區附近，與哥德區及音樂宮順路</div>
+            午餐 ＋ 咖啡：<a href="https://www.google.com/maps/search/?api=1&query=Nomad+Coffee+Lab+%26+Shop+Barcelona" class="nav-link" target="_blank">Nomad Coffee</a>
+            <div class="timeline-note">在老城區／哥德區周邊用午餐並喝 Nomad Coffee</div>
           </div>
         </div>
         <div class="timeline-item">
-          <div class="timeline-time">16:45 - 17:15 (CET)</div>
+          <div class="timeline-time">16:00 - 17:15 (CET)</div>
           <div class="timeline-content">
-            <a href="https://www.google.com/maps/search/?api=1&query=Palau+de+la+M%C3%BAsica+Catalana" class="nav-link" target="_blank">加泰隆尼亞音樂宮</a>
-            <div class="timeline-note">外觀拍照（若想入內參觀需提前訂票）</div>
+            <a href="https://www.google.com/maps/search/?api=1&query=Gothic+Quarter+Barcelona" class="nav-link" target="_blank">哥德區</a> ＆ <a href="https://www.google.com/maps/search/?api=1&query=Barcelona+Cathedral" class="nav-link" target="_blank">巴塞隆納主教座堂</a> ➔ <a href="https://www.google.com/maps/search/?api=1&query=Palau+de+la+M%C3%BAsica+Catalana" class="nav-link" target="_blank">加泰隆尼亞音樂宮</a> ➔ <a href="https://www.google.com/maps/search/?api=1&query=Jon+Cake+Barcelona" class="nav-link" target="_blank">Jon Cake</a>
+            <div class="timeline-note">Jon Cake 週六約 12:00–20:00 營業，走一走遇到順手買巴斯克蛋糕</div>
           </div>
         </div>
         <div class="timeline-item">
@@ -431,28 +414,37 @@
             <div class="timeline-note">2 月日落約 18:10–18:20，海風偏冷記得加件外套</div>
           </div>
         </div>
+        <div class="timeline-item">
+          <div class="timeline-time">19:00 - 20:30 (CET)</div>
+          <div class="timeline-content">晚餐時間（巴塞隆內塔海邊或老城區海鮮燉飯／Tapas）</div>
+        </div>
       </div>
     </div>
 
     <!-- Day 6 -->
     <div style="margin-bottom: 20px;">
       <div class="day-header" onclick="toggleCollapsible('day6Map')">
-        <div class="day-title">Day 6 | 2027/02/07 (日) 巴塞隆納建築探索</div>
+        <div class="day-title">Day 6 | 2027/02/07 (日) 蒙特塞拉特山一日遊</div>
         <div class="day-map-toggle">🗺️ 展開路線</div>
       </div>
       <div id="day6Map" class="collapsible-content">
-        <a href="https://www.google.com/maps/dir/?api=1&origin=HOTEL+REGINA+BARCELONA&destination=Brunch+%26+Cake+Barcelona+Enric+Granados" target="_blank" class="btn btn-sm">開啟飯店 ➔ Brunch & Cake 導航</a>
+        <a href="https://www.google.com/maps/dir/?api=1&origin=HOTEL+REGINA+BARCELONA&destination=Montserrat+Monastery" target="_blank" class="btn btn-sm">開啟飯店 ➔ 蒙特塞拉特山導航</a>
       </div>
       <div class="timeline">
         <div class="timeline-item">
-          <div class="timeline-time">早午餐 (CET)</div>
+          <div class="timeline-time">08:30 - 15:00 預計 (CET)</div>
           <div class="timeline-content">
-            <a href="https://www.google.com/maps/search/?api=1&query=Brunch+%26+Cake+near+Hotel+Regina+Barcelona" class="nav-link" target="_blank">Brunch & Cake</a>（離飯店最近分店）
+            <a href="https://www.google.com/maps/search/?api=1&query=Montserrat+Monastery" class="nav-link" target="_blank">蒙特塞拉特山齒輪火車 ＆ 黑聖母導覽團</a><span class="badge-ticket">需訂票</span>
+            <div class="timeline-note">行程約 5–7 小時（約 USD 74/人）；週日正常開放，但上午 11:00 有彌撒人潮較多；午餐於山上自由解決</div>
           </div>
         </div>
         <div class="timeline-item">
-          <div class="timeline-time">全天 (CET)</div>
-          <div class="timeline-content">奎爾公園 <span class="badge-ticket">需提前訂票</span>、市區散步</div>
+          <div class="timeline-time">15:30 - 18:30 (CET)</div>
+          <div class="timeline-content">返回巴塞隆納市區，回飯店休息或周邊自由散步</div>
+        </div>
+        <div class="timeline-item">
+          <div class="timeline-time">19:00 - 20:30 (CET)</div>
+          <div class="timeline-content">晚餐時間（市區自由用餐）</div>
         </div>
       </div>
     </div>
@@ -464,13 +456,14 @@
         <div class="day-map-toggle">🗺️ 展開路線</div>
       </div>
       <div id="day7Map" class="collapsible-content">
-        <a href="https://www.google.com/maps/dir/?api=1&origin=HOTEL+REGINA+BARCELONA&waypoints=Xurreria+Laietana+Barcelona|Sagrada+Familia+Carrer+de+la+Marina+entrance|Paloma+Wool+Avinguda+Diagonal+360+Barcelona|Casa+Mil%C3%A0+Barcelona|Casa+Batll%C3%B3+Barcelona|CASA+LOEWE+Barcelona+Passeig+de+Gr%C3%A0cia+35&destination=Pla%C3%A7a+de+Catalunya" target="_blank" class="btn btn-sm">開啟全天多點導航 (油條 ➔ 聖家堂 ➔ Paloma ➔ 高第 ➔ Loewe)</a>
+        <a href="https://www.google.com/maps/dir/?api=1&origin=HOTEL+REGINA+BARCELONA&waypoints=Brunch+%26+Cake+Barcelona+Enric+Granados|Sagrada+Familia+Carrer+de+la+Marina+entrance|Paloma+Wool+Avinguda+Diagonal+360+Barcelona|Casa+Mil%C3%A0+Barcelona|Casa+Batll%C3%B3+Barcelona|CASA+LOEWE+Barcelona+Passeig+de+Gr%C3%A0cia+35|Xurreria+Laietana+Barcelona&destination=Pla%C3%A7a+de+Catalunya" target="_blank" class="btn btn-sm">開啟全天多點導航</a>
       </div>
       <div class="timeline">
         <div class="timeline-item">
-          <div class="timeline-time">08:00 建議 (CET)</div>
+          <div class="timeline-time">08:15 建議 (CET)</div>
           <div class="timeline-content">
-            早餐：<a href="https://www.google.com/maps/search/?api=1&query=Xurreria+Laietana+Barcelona" class="nav-link" target="_blank">Xurreria Laietana 西班牙油條</a>
+            早餐：<a href="https://www.google.com/maps/search/?api=1&query=Brunch+%26+Cake+near+Hotel+Regina+Barcelona" class="nav-link" target="_blank">Brunch & Cake</a>（離飯店最近分店）
+            <div class="timeline-note">⚠️ 注意多數分店 09:00 開門，09:45 須進聖家堂；若時間太趕可改至聖家堂後 11:45 當早午餐</div>
           </div>
         </div>
         <div class="timeline-item">
@@ -485,7 +478,7 @@
           <div class="timeline-time">11:45 - 12:30 (CET)</div>
           <div class="timeline-content">
             逛街：<a href="https://www.google.com/maps/search/?api=1&query=Paloma+Wool+Avinguda+Diagonal+360+Barcelona" class="nav-link" target="_blank">Paloma Wool 旗艦店</a>
-            <div class="timeline-note">Av. Diagonal 360（11:00 開門，聖家堂步行約 12 分鐘，剛好順路往格拉西亞大道）</div>
+            <div class="timeline-note">Av. Diagonal 360（11:00 開門，聖家堂步行約 12 分鐘）</div>
           </div>
         </div>
         <div class="timeline-item">
@@ -500,18 +493,29 @@
           </div>
         </div>
         <div class="timeline-item">
-          <div class="timeline-time">14:45 - 16:30 (CET)</div>
+          <div class="timeline-time">14:45 - 16:00 (CET)</div>
           <div class="timeline-content">
             <a href="https://www.google.com/maps/search/?api=1&query=CASA+LOEWE+Barcelona+Passeig+de+Gr%C3%A0cia+35" class="nav-link" target="_blank">Casa Loewe 旗艦店</a> ＆ <a href="https://www.google.com/maps/search/?api=1&query=Passeig+de+Gr%C3%A0cia+Barcelona" class="nav-link" target="_blank">格拉西亞大道</a>
-            <div class="timeline-note">Loewe 旗艦店就在巴特羅之家旁（Passeig de Gràcia 35），記得帶護照辦理退稅</div>
+            <div class="timeline-note">Loewe 旗艦店就在巴特羅之家旁，記得帶護照辦理退稅</div>
           </div>
         </div>
         <div class="timeline-item">
-          <div class="timeline-time">16:30 - 17:30 (CET)</div>
+          <div class="timeline-time">16:00 - 16:45 (CET)</div>
+          <div class="timeline-content">
+            下午點心：<a href="https://www.google.com/maps/search/?api=1&query=Xurreria+Laietana+Barcelona" class="nav-link" target="_blank">Xurreria Laietana 西班牙油條</a>
+            <div class="timeline-note">安排於正餐之間的點心時間，搭巧克力醬最剛好</div>
+          </div>
+        </div>
+        <div class="timeline-item">
+          <div class="timeline-time">16:45 - 17:30 (CET)</div>
           <div class="timeline-content">
             <a href="https://www.google.com/maps/search/?api=1&query=Pla%C3%A7a+de+Catalunya+Barcelona" class="nav-link" target="_blank">加泰隆尼亞廣場 Plaça de Catalunya</a>
             <div class="timeline-note">逛完步行約 3 分鐘即可返回 Hotel Regina Barcelona</div>
           </div>
+        </div>
+        <div class="timeline-item">
+          <div class="timeline-time">19:00 - 20:30 (CET)</div>
+          <div class="timeline-content">晚餐時間（市區自由用餐）</div>
         </div>
       </div>
     </div>
@@ -519,22 +523,33 @@
     <!-- Day 8 -->
     <div style="margin-bottom: 20px;">
       <div class="day-header" onclick="toggleCollapsible('day8Map')">
-        <div class="day-title">Day 8 | 2027/02/09 (二) 巴塞隆納 ➔ 馬德里</div>
+        <div class="day-title">Day 8 | 2027/02/09 (二) 奎爾公園 ➔ 馬德里</div>
         <div class="day-map-toggle">🗺️ 展開路線</div>
       </div>
       <div id="day8Map" class="collapsible-content">
-        <a href="https://www.google.com/maps/dir/?api=1&origin=HOTEL+REGINA+BARCELONA&destination=Buenas+Migas+Pla%C3%A7a+de+la+Universitat+1+Barcelona" target="_blank" class="btn btn-sm">開啟飯店 ➔ Buenas Migas 導航</a>
+        <a href="https://www.google.com/maps/dir/?api=1&origin=HOTEL+REGINA+BARCELONA&waypoints=Buenas+Migas+Pla%C3%A7a+de+la+Universitat+1+Barcelona&destination=Park+G%C3%BCell+Barcelona" target="_blank" class="btn btn-sm">開啟飯店 ➔ 早餐 ➔ 奎爾公園導航</a>
       </div>
       <div class="timeline">
         <div class="timeline-item">
-          <div class="timeline-time">早餐 (CET)</div>
+          <div class="timeline-time">08:00 - 09:00 (CET)</div>
           <div class="timeline-content">
             輕食早餐：<a href="https://www.google.com/maps/search/?api=1&query=Buenas+Migas+Pla%C3%A7a+de+la+Universitat+1+Barcelona" class="nav-link" target="_blank">Buenas Migas</a>（大學廣場分店，步行即達）
           </div>
         </div>
         <div class="timeline-item">
+          <div class="timeline-time">09:30 - 12:00 (CET)</div>
+          <div class="timeline-content">
+            <a href="https://www.google.com/maps/search/?api=1&query=Park+G%C3%BCell+Barcelona" class="nav-link" target="_blank">奎爾公園 Park Güell</a><span class="badge-ticket">需提前訂票</span>
+            <div class="timeline-note">由 2/7 移至 2/9 上午，預留約 2 小時拍照參觀</div>
+          </div>
+        </div>
+        <div class="timeline-item">
+          <div class="timeline-time">12:30 - 13:30 (CET)</div>
+          <div class="timeline-content">午餐時間 ＋ 回 Hotel Regina 拿行李</div>
+        </div>
+        <div class="timeline-item">
           <div class="timeline-time">下午 (CET)</div>
-          <div class="timeline-content">搭乘高鐵返回馬德里 ➔ 入住 Hotel Sardinero Madrid</div>
+          <div class="timeline-content">搭乘高鐵返回馬德里（建議選 14:00–15:00 以後的班次） ➔ 入住 Hotel Sardinero Madrid</div>
         </div>
       </div>
     </div>
@@ -563,9 +578,10 @@
     <div class="card-title">📝 待辦清單</div>
     <ul class="todo-list">
       <li>下載聖家堂官方 App 並預先載入語音導覽</li>
+      <li>預訂 2/7 蒙特塞拉特山齒輪火車與黑聖母導覽團</li>
       <li>預訂 2/6 馬德里至巴塞隆納高鐵票（參考班次 Renfe AVE 03093, 09:27 出發）</li>
-      <li>預訂 2/9 巴塞隆納至馬德里回程高鐵票</li>
-      <li>預訂奎爾公園 (Park Güell) 門票</li>
+      <li>預訂 2/9 巴塞隆納至馬德里回程高鐵票（建議 14:00–15:00 後班次）</li>
+      <li>預訂 2/9 上午奎爾公園 (Park Güell) 門票</li>
       <li>預訂普拉多美術館門票</li>
       <li>確認加泰隆尼亞音樂宮是否要入內參觀（若要則需提前訂票）</li>
       <li>辦理申根保險與國際駕照 (自駕駕駛)</li>
@@ -604,21 +620,4 @@
       const days = Math.floor(diff / (1000 * 60 * 60 * 24));
       const hours = Math.floor((diff % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
       const minutes = Math.floor((diff % (1000 * 60 * 60)) / (1000 * 60));
-      const seconds = Math.floor((diff % (1000 * 60)) / 1000);
-
-      const pad = (n) => String(n).padStart(2, "0");
-      displayEl.textContent = `${days}天 ${pad(hours)}時 ${pad(minutes)}分 ${pad(seconds)}秒`;
-    }
-
-    updateCountdown();
-    setInterval(updateCountdown, 1000);
-  })();
-
-  function toggleCollapsible(id) {
-    const el = document.getElementById(id);
-    if (el) el.classList.toggle("active");
-  }
-</script>
-
-</body>
-</html>
+      const seconds = Math.floor((diff % (1000
