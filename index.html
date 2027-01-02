@@ -113,7 +113,7 @@
       color: var(--text-main);
       border: 1px solid var(--border-color);
     }
-    .btn-sm { padding: 4px 8px; font-size: 0.75rem; width: auto; }
+    .btn-sm { padding: 6px 10px; font-size: 0.78rem; width: auto; }
 
     /* 已確認預訂 */
     .booking-item {
@@ -135,7 +135,7 @@
       border-bottom: 1px dashed var(--border-color);
     }
     .day-title { font-size: 1.05rem; font-weight: 700; }
-    .day-map-toggle { font-size: 0.8rem; color: var(--accent-color); }
+    .day-map-toggle { font-size: 0.8rem; color: var(--accent-color); white-space: nowrap; margin-left: 8px; }
     .timeline { margin-top: 12px; position: relative; padding-left: 20px; }
     .timeline::before {
       content: '';
@@ -159,6 +159,7 @@
     }
     .timeline-time { font-size: 0.75rem; font-weight: 700; color: var(--accent-color); }
     .timeline-content { font-size: 0.9rem; color: var(--text-main); }
+    .timeline-note { font-size: 0.78rem; color: var(--text-sub); margin-top: 2px; }
     .badge-ticket {
       display: inline-block;
       background: #e74c3c;
@@ -234,17 +235,14 @@
         <path d="M 405,100 Q 315,130 230,150" stroke="#ea580c" stroke-width="2.5" stroke-dasharray="4,4" fill="none"/>
 
         <!-- 城市標點與文字 -->
-        <!-- 馬德里 Madrid -->
         <circle cx="230" cy="150" r="7" fill="#dc2626" stroke="#ffffff" stroke-width="2"/>
         <text x="230" y="135" font-size="13" font-weight="800" text-anchor="middle" fill="#991b1b">馬德里 Madrid</text>
         <text x="230" y="168" font-size="10" font-weight="bold" text-anchor="middle" fill="#475569">(住3晚)</text>
 
-        <!-- 托雷多 Toledo -->
         <circle cx="210" cy="190" r="6" fill="#0284c7" stroke="#ffffff" stroke-width="2"/>
         <text x="210" y="210" font-size="12" font-weight="800" text-anchor="middle" fill="#0369a1">托雷多 Toledo</text>
         <text x="210" y="223" font-size="10" font-weight="bold" text-anchor="middle" fill="#475569">(住1晚 Parador)</text>
 
-        <!-- 巴塞隆納 Barcelona -->
         <circle cx="405" cy="100" r="6" fill="#9333ea" stroke="#ffffff" stroke-width="2"/>
         <text x="405" y="85" font-size="12" font-weight="800" text-anchor="middle" fill="#6b21a8">巴塞隆納 Barcelona</text>
         <text x="405" y="118" font-size="10" font-weight="bold" text-anchor="middle" fill="#475569">(住3晚 Regina)</text>
@@ -329,220 +327,4 @@
       <div class="timeline">
         <div class="timeline-item">
           <div class="timeline-time">00:40 (GMT+8) - 08:30 (CET)</div>
-          <div class="timeline-content">CX315 香港 ➔ 馬德里 (MAD 4S 航廈)</div>
-        </div>
-        <div class="timeline-item">
-          <div class="timeline-time">08:30 - 09:30 (CET)</div>
-          <div class="timeline-content">入境、機場取車自駕前往 Toledo (約 1 小時車程)</div>
-        </div>
-        <div class="timeline-item">
-          <div class="timeline-time">下午 (CET)</div>
-          <div class="timeline-content"><a href="https://www.google.com/maps/search/?api=1&query=Toledo+Old+Town" class="nav-link" target="_blank">Toledo 古城漫遊</a>、入住 Parador de Toledo</div>
-        </div>
-      </div>
-    </div>
-
-    <!-- Day 3 -->
-    <div style="margin-bottom: 20px;">
-      <div class="day-header" onclick="toggleCollapsible('day3Map')">
-        <div class="day-title">Day 3 | 2027/02/04 (四) Toledo ➔ 馬德里還車</div>
-        <div class="day-map-toggle">🗺️ 展開路線</div>
-      </div>
-      <div id="day3Map" class="collapsible-content">
-        <a href="https://www.google.com/maps/dir/?api=1&origin=Parador+de+Toledo&destination=Hotel+Sardinero+Madrid" target="_blank" class="btn btn-sm">開啟導航返回馬德里</a>
-      </div>
-      <div class="timeline">
-        <div class="timeline-item">
-          <div class="timeline-time">上午 (CET)</div>
-          <div class="timeline-content">Toledo 古城景點探索與退房（備案：Aranjuez 水岸或 Chinchón 圓形廣場）</div>
-        </div>
-        <div class="timeline-item">
-          <div class="timeline-time">下午 (CET)</div>
-          <div class="timeline-content">自駕返回馬德里市區還車 ➔ 入住 Hotel Sardinero Madrid</div>
-        </div>
-      </div>
-    </div>
-
-    <!-- Day 4 -->
-    <div style="margin-bottom: 20px;">
-      <div class="day-header">
-        <div class="day-title">Day 4 | 2027/02/05 (五) 馬德里市區 (除夕)</div>
-      </div>
-      <div class="timeline">
-        <div class="timeline-item">
-          <div class="timeline-time">全天 (CET)</div>
-          <div class="timeline-content">馬德里市區巡禮（普拉多美術館<span class="badge-ticket">需預約</span>、主廣場、皇宮）</div>
-        </div>
-      </div>
-    </div>
-
-    <!-- Day 5 -->
-    <div style="margin-bottom: 20px;">
-      <div class="day-header">
-        <div class="day-title">Day 5 | 2027/02/06 (六) 馬德里 ➔ 巴塞隆納 (初一)</div>
-      </div>
-      <div class="timeline">
-        <div class="timeline-item">
-          <div class="timeline-time">下午 (CET)</div>
-          <div class="timeline-content">搭乘高鐵火車 (約3小時) 前往巴塞隆納 ➔ 入住 HOTEL REGINA BARCELONA</div>
-        </div>
-      </div>
-    </div>
-
-    <!-- Day 6 -->
-    <div style="margin-bottom: 20px;">
-      <div class="day-header" onclick="toggleCollapsible('day6Map')">
-        <div class="day-title">Day 6 | 2027/02/07 (日) 巴塞隆納建築探索</div>
-        <div class="day-map-toggle">🗺️ 展開路線</div>
-      </div>
-      <div id="day6Map" class="collapsible-content">
-        <a href="https://www.google.com/maps/dir/?api=1&origin=HOTEL+REGINA+BARCELONA&destination=Brunch+%26+Cake+Barcelona+Enric+Granados" target="_blank" class="btn btn-sm">開啟飯店 ➔ Brunch & Cake 導航</a>
-      </div>
-      <div class="timeline">
-        <div class="timeline-item">
-          <div class="timeline-time">早午餐 (CET)</div>
-          <div class="timeline-content">
-            <a href="https://www.google.com/maps/search/?api=1&query=Brunch+%26+Cake+near+Hotel+Regina+Barcelona" class="nav-link" target="_blank">Brunch & Cake</a>（離飯店最近分店）
-          </div>
-        </div>
-        <div class="timeline-item">
-          <div class="timeline-time">全天 (CET)</div>
-          <div class="timeline-content">奎爾公園 <span class="badge-ticket">需提前訂票</span>、巴特婁之家、市區散步</div>
-        </div>
-      </div>
-    </div>
-
-    <!-- Day 7 -->
-    <div style="margin-bottom: 20px;">
-      <div class="day-header" onclick="toggleCollapsible('day7Map')">
-        <div class="day-title">Day 7 | 2027/02/08 (一) 聖家堂參觀</div>
-        <div class="day-map-toggle">🗺️ 展開路線</div>
-      </div>
-      <div id="day7Map" class="collapsible-content">
-        <a href="https://www.google.com/maps/dir/?api=1&origin=HOTEL+REGINA+BARCELONA&waypoints=Xurreria+Laietana+Barcelona&destination=Sagrada+Familia+Carrer+de+la+Marina+entrance" target="_blank" class="btn btn-sm">開啟全天多點導航 (飯店 ➔ 油條店 ➔ 聖家堂)</a>
-      </div>
-      <div class="timeline">
-        <div class="timeline-item">
-          <div class="timeline-time">08:00 建議 (CET)</div>
-          <div class="timeline-content">
-            早餐：<a href="https://www.google.com/maps/search/?api=1&query=Xurreria+Laietana+Barcelona" class="nav-link" target="_blank">Xurreria Laietana 西班牙油條</a>
-          </div>
-        </div>
-        <div class="timeline-item">
-          <div class="timeline-time">09:45 (CET)</div>
-          <div class="timeline-content">
-            <a href="https://www.google.com/maps/search/?api=1&query=Sagrada+Familia+Carrer+de+la+Marina+entrance" class="nav-link" target="_blank">聖家堂 Sagrada Família</a>
-            <span class="badge-confirmed">已出票</span><br>
-            由 Carrer de la Marina 入場，請帶護照查驗並準備官方 App 語音導覽
-          </div>
-        </div>
-      </div>
-    </div>
-
-    <!-- Day 8 -->
-    <div style="margin-bottom: 20px;">
-      <div class="day-header" onclick="toggleCollapsible('day8Map')">
-        <div class="day-title">Day 8 | 2027/02/09 (二) 巴塞隆納 ➔ 馬德里</div>
-        <div class="day-map-toggle">🗺️ 展開路線</div>
-      </div>
-      <div id="day8Map" class="collapsible-content">
-        <a href="https://www.google.com/maps/dir/?api=1&origin=HOTEL+REGINA+BARCELONA&destination=Buenas+Migas+Pla%C3%A7a+de+la+Universitat+1+Barcelona" target="_blank" class="btn btn-sm">開啟飯店 ➔ Buenas Migas 導航</a>
-      </div>
-      <div class="timeline">
-        <div class="timeline-item">
-          <div class="timeline-time">早餐 (CET)</div>
-          <div class="timeline-content">
-            輕食早餐：<a href="https://www.google.com/maps/search/?api=1&query=Buenas+Migas+Pla%C3%A7a+de+la+Universitat+1+Barcelona" class="nav-link" target="_blank">Buenas Migas</a>（大學廣場分店，步行即達）
-          </div>
-        </div>
-        <div class="timeline-item">
-          <div class="timeline-time">下午 (CET)</div>
-          <div class="timeline-content">搭乘高鐵返回馬德里 ➔ 入住 Hotel Sardinero Madrid</div>
-        </div>
-      </div>
-    </div>
-
-    <!-- Day 9-11 -->
-    <div>
-      <div class="day-header">
-        <div class="day-title">Day 9-11 | 2027/02/10-11 返台</div>
-      </div>
-      <div class="timeline">
-        <div class="timeline-item">
-          <div class="timeline-time">02/10 09:00 (CET)</div>
-          <div class="timeline-content">抵達馬德里機場 (MAD 4S) 辦理退稅</div>
-        </div>
-        <div class="timeline-item">
-          <div class="timeline-time">02/10 11:25 (CET)</div>
-          <div class="timeline-content">CX372 起飛 ➔ 02/11 11:00 (GMT+8) 抵達台北 (TPE)</div>
-        </div>
-      </div>
-    </div>
-
-  </div>
-
-  <!-- 5. 待辦清單 (純列表) -->
-  <div class="card">
-    <div class="card-title">📝 待辦清單</div>
-    <ul class="todo-list">
-      <li>下載聖家堂官方 App 並預先載入語音導覽</li>
-      <li>預訂馬德里至巴塞隆納往返高鐵火車票 (Renfe / Iryo / Ouigo)</li>
-      <li>預訂奎爾公園 (Park Güell) 門票</li>
-      <li>預訂普拉多美術館門票</li>
-      <li>辦理申根保險與國際駕照 (自駕駕駛)</li>
-      <li>準備歐元現金與開通海外刷卡回饋信用卡</li>
-    </ul>
-  </div>
-
-  <!-- 6. 實用貼士 -->
-  <div class="card">
-    <div class="card-title">💡 實用貼士</div>
-    <div style="font-size: 0.85rem; color: var(--text-sub); line-height: 1.6;">
-      <p>🚨 <strong>緊急電話：</strong> 歐洲通用緊急號碼 112</p>
-      <p>💶 <strong>退稅提示：</strong> 西班牙無最低退稅門檻，認明 DIVA 標誌，離境時在馬德里機場 4S 航廈機器掃碼辦理。</p>
-      <p>⚠️ <strong>防小偷：</strong> 巴塞隆納蘭布拉大道、聖家堂周邊及地鐵站請格外注意隨身包包。</p>
-      <p>🔌 <strong>插頭標準：</strong> 雙圓孔歐規插頭 (230V, 50Hz)。</p>
-    </div>
-  </div>
-
-</div>
-
-<script>
-  // 動態倒數計時器 (帶時區)
-  function updateCountdown() {
-    // 目標時間：2027-02-02 18:35:00 UTC+8
-    const targetDate = new Date("2027-02-02T18:35:00+08:00").getTime();
-    const now = new Date().getTime();
-    const diff = targetDate - now;
-
-    if (diff <= 0) {
-      document.getElementById("timerDisplay").innerText = "行程進行中 / 已結束";
-      return;
-    }
-
-    const days = Math.floor(diff / (1000 * 60 * 60 * 24));
-    const hours = Math.floor((diff % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
-    const minutes = Math.floor((diff % (1000 * 60 * 60)) / (1000 * 60));
-    const seconds = Math.floor((diff % (1000 * 60)) / 1000);
-
-    const pad = (n) => n.toString().padStart(2, '0');
-    document.getElementById("timerDisplay").innerText = 
-      `${days}天 ${pad(hours)}時 ${pad(minutes)}分 ${pad(seconds)}秒`;
-  }
-
-  setInterval(updateCountdown, 1000);
-  updateCountdown();
-
-  // 折疊路線圖切換
-  function toggleCollapsible(id) {
-    const el = document.getElementById(id);
-    if (el.classList.contains('active')) {
-      el.classList.remove('active');
-    } else {
-      el.classList.add('active');
-    }
-  }
-</script>
-
-</body>
-</html>
+          <div class="timeline-content">CX315 香港 ➔ 馬德里 (MAD 4S 航
