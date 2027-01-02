@@ -14,6 +14,7 @@
       --accent-light: #fbeee1;
       --border-color: #e5e7eb;
       --map-bg: #e0f2fe;
+      --food-color: #15803d;
       --shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05), 0 2px 4px -1px rgba(0, 0, 0, 0.03);
     }
 
@@ -27,6 +28,7 @@
         --accent-light: #372827;
         --border-color: #374151;
         --map-bg: #0f172a;
+        --food-color: #4ade80;
         --shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.3);
       }
     }
@@ -60,6 +62,12 @@
       align-items: center;
       gap: 8px;
       color: var(--accent-color);
+    }
+
+    /* 餐廳與美食綠色標示 */
+    .food-text {
+      color: var(--food-color) !important;
+      font-weight: 700;
     }
 
     /* 頂部倒數卡片 */
@@ -352,7 +360,7 @@
         <div class="timeline-item">
           <div class="timeline-time">11:30 - 15:00 (CET)</div>
           <div class="timeline-content">
-            抵達 <a href="https://www.google.com/maps/search/?api=1&query=Parador+de+Toledo" class="nav-link" target="_blank">Parador de Toledo</a> 放行李、吃午餐休息
+            抵達 <a href="https://www.google.com/maps/search/?api=1&query=Parador+de+Toledo" class="nav-link" target="_blank">Parador de Toledo</a> 放行李、<span class="food-text">吃午餐</span>休息
             <div class="timeline-note">附近免費公共停車；14:00 起辦理入住</div>
           </div>
         </div>
@@ -393,7 +401,7 @@
       <div class="timeline">
         <div class="timeline-item">
           <div class="timeline-time">08:00 - 09:45 (CET)</div>
-          <div class="timeline-content">享用飯店早餐、整理行李</div>
+          <div class="timeline-content"><span class="food-text">享用飯店早餐</span>、整理行李</div>
         </div>
         <div class="timeline-item">
           <div class="timeline-time">09:45 - 11:30 (CET)</div>
@@ -410,7 +418,7 @@
         <div class="timeline-item">
           <div class="timeline-time">12:30 - 14:45 (CET)</div>
           <div class="timeline-content">
-            <a href="https://www.google.com/maps/search/?api=1&query=Royal+Palace+of+Aranjuez" class="nav-link" target="_blank">Aranjuez</a> 午餐（12:30）＆ 花園散步（13:45–14:45）
+            <a href="https://www.google.com/maps/search/?api=1&query=Royal+Palace+of+Aranjuez" class="nav-link" target="_blank">Aranjuez</a> <span class="food-text">午餐</span>（12:30）＆ 花園散步（13:45–14:45）
             <div class="transit-tag">🚗 由 Toledo 自駕約 45 分鐘</div>
             <div class="timeline-note">皇宮內部視當天體力決定，可進可不進</div>
           </div>
@@ -425,7 +433,7 @@
         </div>
         <div class="timeline-item">
           <div class="timeline-time">19:00 - 20:30 (CET)</div>
-          <div class="timeline-content">飯店附近輕鬆吃晚餐</div>
+          <div class="timeline-content"><span class="food-text">飯店附近輕鬆吃晚餐</span></div>
         </div>
       </div>
     </div>
@@ -450,7 +458,7 @@
         <div class="day-map-toggle">🗺️ 展開路線</div>
       </div>
       <div id="day5Map" class="collapsible-content">
-        <a href="https://www.google.com/maps/dir/?api=1&origin=HOTEL+REGINA+BARCELONA&waypoints=Portal+de+l%27%C3%80ngel+Barcelona|Nude+Project+Carrer+dels+Boters+6+Barcelona|Barcelona+Cathedral|Pla%C3%A7a+de+Sant+Felip+Neri|Pla%C3%A7a+del+Rei+Barcelona|Palau+de+la+M%C3%BAsica+Catalana|Mercat+de+Santa+Caterina|Jon+Cake+Barcelona&destination=Basilica+of+Santa+Maria+del+Mar" target="_blank" class="btn btn-sm">開啟老城區全天多點導航 (全程約 3.5 公里)</a>
+        <a href="https://www.google.com/maps/dir/?api=1&origin=HOTEL+REGINA+BARCELONA&waypoints=Portal+de+l%27%C3%80ngel+Barcelona|Nude+Project+Carrer+dels+Boters+6+Barcelona|Barcelona+Cathedral|Pla%C3%A7a+de+Sant+Felip+Neri|Pla%C3%A7a+del+Rei+Barcelona|Palau+de+la+M%C3%BAsica+Catalana|Mercat+de+Santa+Caterina|Basilica+of+Santa+Maria+del+Mar&destination=Jon+Cake+Barcelona" target="_blank" class="btn btn-sm">開啟老城區全天多點導航 (全程約 3.5 公里)</a>
       </div>
       <div class="timeline">
         <div class="timeline-item">
@@ -477,7 +485,7 @@
         <div class="timeline-item">
           <div class="timeline-time">14:00 - 15:00 (CET)</div>
           <div class="timeline-content">
-            飯店附近午餐
+            <span class="food-text">飯店附近午餐</span>
             <div class="timeline-note">避開蘭布拉大道觀光餐廳，在飯店周邊或 Portal de l'Àngel 小巷吃</div>
           </div>
         </div>
@@ -505,7 +513,7 @@
           </div>
         </div>
         <div class="timeline-item">
-          <div class="timeline-time">16:50 - 17:05 (CET)</div>
+          <div class="timeline-time">16:50 - 17:00 (CET)</div>
           <div class="timeline-content">
             <a href="https://www.google.com/maps/search/?api=1&query=Mercat+de+Santa+Caterina+Barcelona" class="nav-link" target="_blank">Santa Caterina 市場</a>（戶外拍彩色屋頂）
             <div class="transit-tag">🚶 由音樂宮步行約 4 分鐘</div>
@@ -513,24 +521,24 @@
           </div>
         </div>
         <div class="timeline-item">
-          <div class="timeline-time">17:05 - 17:45 (CET)</div>
-          <div class="timeline-content">
-            <a href="https://www.google.com/maps/search/?api=1&query=Jon+Cake+Barcelona" class="nav-link" target="_blank">Jon Cake</a> 買蛋糕 ＋ 坐下喝咖啡休息
-            <div class="transit-tag">🚶 由市場步行約 5 分鐘</div>
-            <div class="timeline-note">咖啡店形式、開到 20:00，讓長輩坐下來喘口氣</div>
-          </div>
-        </div>
-        <div class="timeline-item">
-          <div class="timeline-time">17:45 - 18:00 (CET)</div>
+          <div class="timeline-time">17:00 - 17:30 (CET)</div>
           <div class="timeline-content">
             <a href="https://www.google.com/maps/search/?api=1&query=Basilica+of+Santa+Maria+del+Mar" class="nav-link" target="_blank">海洋聖母教堂</a>（外觀拍照）
-            <div class="transit-tag">🚶 就在 Jon Cake 旁步行 2–3 分鐘</div>
+            <div class="transit-tag">🚶 由市場步行約 5–7 分鐘</div>
           </div>
         </div>
         <div class="timeline-item">
-          <div class="timeline-time">18:00 - 19:30 (CET)</div>
+          <div class="timeline-time">17:30 - 17:50 (CET)</div>
           <div class="timeline-content">
-            叫車回飯店休息，19:30 吃晚餐
+            最後一站外帶：<a href="https://www.google.com/maps/search/?api=1&query=Jon+Cake+Barcelona" class="nav-link food-text" target="_blank">Jon Cake</a>
+            <div class="transit-tag">🚶 就在海洋聖母教堂旁步行 2–3 分鐘</div>
+            <div class="timeline-note">無法內用，外帶巴斯克蛋糕回溫暖飯店享用</div>
+          </div>
+        </div>
+        <div class="timeline-item">
+          <div class="timeline-time">17:50 - 19:30 (CET)</div>
+          <div class="timeline-content">
+            提蛋糕叫車回飯店吃＆休息，19:30 <span class="food-text">吃晚餐</span>
             <div class="transit-tag">🚕 計程車回 Hotel Regina 約 10 分鐘</div>
           </div>
         </div>
@@ -552,7 +560,7 @@
           <div class="timeline-content">
             <a href="https://www.google.com/maps/search/?api=1&query=Montserrat+Monastery" class="nav-link" target="_blank">蒙特塞拉特山齒輪火車 ＆ 黑聖母導覽團</a><span class="badge-ticket">需訂票</span>
             <div class="transit-tag">🚌 導覽團往返（集合點距飯店多為步行 3–15 分鐘）</div>
-            <div class="timeline-note">行程約 5–7 小時（約 USD 74/人）；週日正常開放，但上午 11:00 有彌撒人潮較多；午餐於山上自由解決</div>
+            <div class="timeline-note">行程約 5–7 小時（約 USD 74/人）；週日正常開放，但上午 11:00 有彌撒人潮較多；<span class="food-text">午餐於山上自由解決</span></div>
           </div>
         </div>
         <div class="timeline-item">
@@ -561,7 +569,7 @@
         </div>
         <div class="timeline-item">
           <div class="timeline-time">19:00 - 20:30 (CET)</div>
-          <div class="timeline-content">晚餐時間（市區自由用餐）</div>
+          <div class="timeline-content"><span class="food-text">晚餐時間</span>（市區自由用餐）</div>
         </div>
       </div>
     </div>
@@ -579,7 +587,7 @@
         <div class="timeline-item">
           <div class="timeline-time">08:15 建議 (CET)</div>
           <div class="timeline-content">
-            早餐：<a href="https://www.google.com/maps/search/?api=1&query=Brunch+%26+Cake+near+Hotel+Regina+Barcelona" class="nav-link" target="_blank">Brunch & Cake</a>（離飯店最近分店）
+            <span class="food-text">早餐：</span><a href="https://www.google.com/maps/search/?api=1&query=Brunch+%26+Cake+near+Hotel+Regina+Barcelona" class="nav-link food-text" target="_blank">Brunch & Cake</a>（離飯店最近分店）
             <div class="transit-tag">🚶 飯店步行約 10–12 分鐘</div>
             <div class="timeline-note">⚠️ 注意多數分店 09:00 開門，09:45 須進聖家堂；若太趕可改至聖家堂後 11:45 當早午餐</div>
           </div>
@@ -602,7 +610,7 @@
         </div>
         <div class="timeline-item">
           <div class="timeline-time">12:30 - 13:30 (CET)</div>
-          <div class="timeline-content">周邊自由午餐休息</div>
+          <div class="timeline-content"><span class="food-text">周邊自由午餐休息</span></div>
         </div>
         <div class="timeline-item">
           <div class="timeline-time">13:45 - 14:45 (CET)</div>
@@ -623,7 +631,7 @@
         <div class="timeline-item">
           <div class="timeline-time">16:00 - 16:45 (CET)</div>
           <div class="timeline-content">
-            下午點心：<a href="https://www.google.com/maps/search/?api=1&query=Xurreria+Laietana+Barcelona" class="nav-link" target="_blank">Xurreria Laietana 西班牙油條</a>
+            <span class="food-text">下午點心：</span><a href="https://www.google.com/maps/search/?api=1&query=Xurreria+Laietana+Barcelona" class="nav-link food-text" target="_blank">Xurreria Laietana 西班牙油條</a>
             <div class="transit-tag">🚇 地鐵/叫車約 10 分鐘（步行約 15–18 分）</div>
           </div>
         </div>
@@ -636,7 +644,7 @@
         </div>
         <div class="timeline-item">
           <div class="timeline-time">19:00 - 20:30 (CET)</div>
-          <div class="timeline-content">晚餐時間（市區自由用餐）</div>
+          <div class="timeline-content"><span class="food-text">晚餐時間</span>（市區自由用餐）</div>
         </div>
       </div>
     </div>
@@ -654,7 +662,7 @@
         <div class="timeline-item">
           <div class="timeline-time">08:00 - 09:00 (CET)</div>
           <div class="timeline-content">
-            輕食早餐：<a href="https://www.google.com/maps/search/?api=1&query=Buenas+Migas+Pla%C3%A7a+de+la+Universitat+1+Barcelona" class="nav-link" target="_blank">Buenas Migas</a>
+            <span class="food-text">輕食早餐：</span><a href="https://www.google.com/maps/search/?api=1&query=Buenas+Migas+Pla%C3%A7a+de+la+Universitat+1+Barcelona" class="nav-link food-text" target="_blank">Buenas Migas</a>
             <div class="transit-tag">🚶 飯店步行約 3–5 分鐘</div>
           </div>
         </div>
@@ -669,7 +677,7 @@
         <div class="timeline-item">
           <div class="timeline-time">12:30 - 13:30 (CET)</div>
           <div class="timeline-content">
-            午餐時間 ＋ 回 Hotel Regina 拿行李
+            <span class="food-text">午餐時間</span> ＋ 回 Hotel Regina 拿行李
             <div class="transit-tag">🚕 叫車回飯店約 15–20 分鐘</div>
           </div>
         </div>
